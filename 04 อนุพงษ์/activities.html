@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>กิจกรรมและเกียรติบัตร | อนุพงษ์ ปานหร่าย</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+<style>body{font-family:'Prompt',sans-serif}</style>
+</head>
+<body class="bg-slate-950 text-slate-200 min-h-screen flex flex-col">
+<!-- Navbar -->
+<header class="sticky top-0 z-40 bg-slate-900/90 backdrop-blur border-b border-slate-800">
+<nav class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+<a href="index.html" class="font-semibold text-white">Anupong<span class="text-cyan-400">.P</span></a>
+<div class="flex flex-wrap"><a href="index.html" class="px-3 py-2 text-sm border-b-2 text-slate-400 border-transparent hover:text-white">หน้าแรก</a><a href="about.html" class="px-3 py-2 text-sm border-b-2 text-slate-400 border-transparent hover:text-white">ประวัติส่วนตัว</a><a href="projects.html" class="px-3 py-2 text-sm border-b-2 text-slate-400 border-transparent hover:text-white">ผลงาน</a><a href="activities.html" class="px-3 py-2 text-sm border-b-2 text-cyan-400 border-cyan-400">กิจกรรม</a><a href="contact.html" class="px-3 py-2 text-sm border-b-2 text-slate-400 border-transparent hover:text-white">ติดต่อ</a></div>
+</nav>
+</header>
+<main class="flex-1 max-w-6xl mx-auto w-full px-4 py-10">
+<h1 class="text-2xl font-semibold text-white mb-6">กิจกรรม</h1>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4"><img src="https://picsum.photos/seed/g1/600/600" alt="กิจกรรม 1" data-full="https://picsum.photos/seed/g1/1400/900" class="lb w-full aspect-square object-cover rounded-lg cursor-zoom-in hover:opacity-80"><img src="https://picsum.photos/seed/g2/600/600" alt="กิจกรรม 2" data-full="https://picsum.photos/seed/g2/1400/900" class="lb w-full aspect-square object-cover rounded-lg cursor-zoom-in hover:opacity-80"><img src="https://picsum.photos/seed/g3/600/600" alt="กิจกรรม 3" data-full="https://picsum.photos/seed/g3/1400/900" class="lb w-full aspect-square object-cover rounded-lg cursor-zoom-in hover:opacity-80"><img src="https://picsum.photos/seed/g4/600/600" alt="กิจกรรม 4" data-full="https://picsum.photos/seed/g4/1400/900" class="lb w-full aspect-square object-cover rounded-lg cursor-zoom-in hover:opacity-80"><img src="https://picsum.photos/seed/g5/600/600" alt="กิจกรรม 5" data-full="https://picsum.photos/seed/g5/1400/900" class="lb w-full aspect-square object-cover rounded-lg cursor-zoom-in hover:opacity-80"><img src="https://picsum.photos/seed/g6/600/600" alt="กิจกรรม 6" data-full="https://picsum.photos/seed/g6/1400/900" class="lb w-full aspect-square object-cover rounded-lg cursor-zoom-in hover:opacity-80"></div>
+<h2 class="text-2xl font-semibold text-white mt-14 mb-6">เกียรติบัตร</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"><img src="https://picsum.photos/seed/c1/600/420" alt="เกียรติบัตร 1" data-full="https://picsum.photos/seed/c1/1400/980" class="lb w-full aspect-[10/7] object-cover rounded-lg border border-slate-700 cursor-zoom-in hover:opacity-80"><img src="https://picsum.photos/seed/c2/600/420" alt="เกียรติบัตร 2" data-full="https://picsum.photos/seed/c2/1400/980" class="lb w-full aspect-[10/7] object-cover rounded-lg border border-slate-700 cursor-zoom-in hover:opacity-80"><img src="https://picsum.photos/seed/c3/600/420" alt="เกียรติบัตร 3" data-full="https://picsum.photos/seed/c3/1400/980" class="lb w-full aspect-[10/7] object-cover rounded-lg border border-slate-700 cursor-zoom-in hover:opacity-80"><img src="https://picsum.photos/seed/c4/600/420" alt="เกียรติบัตร 4" data-full="https://picsum.photos/seed/c4/1400/980" class="lb w-full aspect-[10/7] object-cover rounded-lg border border-slate-700 cursor-zoom-in hover:opacity-80"></div>
+<div id="lb" class="hidden fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4 cursor-zoom-out"><img id="lbImg" src="" alt="" class="max-h-full max-w-full object-contain rounded-lg"></div>
+</main>
+<!-- Footer -->
+<footer class="border-t border-slate-800 bg-slate-900 text-center text-sm text-slate-500 py-6">
+<p>© 2026 นายอนุพงษ์ ปานหร่าย · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+</footer>
+<script>
+const lb=document.getElementById('lb'),li=document.getElementById('lbImg');
+document.querySelectorAll('.lb').forEach(i=>i.onclick=()=>{li.src=i.dataset.full;lb.classList.remove('hidden');});
+lb.onclick=()=>lb.classList.add('hidden');
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.add('hidden');});
+</script>
+</body>
+</html>
